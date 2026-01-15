@@ -20,7 +20,6 @@ export default function App() {
       <i className="fa-solid fa-address-book text-danger  d-block mx-auto "></i>
       <Blog />
       <Navbar />
-      <Footer />
       <Session2/>
     </>
   );
