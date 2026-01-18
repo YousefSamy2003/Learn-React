@@ -18,6 +18,7 @@ export default function App() {
       <h1 className="text-danger text-center">Session One</h1>
       <i className="fa-solid fa-address-book text-danger d-block mx-auto "></i>
       <i className="fa-solid fa-address-book text-danger  d-block mx-auto "></i>
+       
       <Blog />
       <Navbar />
       <Session2/>
